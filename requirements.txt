@@ -1,0 +1,7 @@
+PyQt6
+mss
+pytesseract
+Pillow
+numpy
+opencv-python
+pyautogui
