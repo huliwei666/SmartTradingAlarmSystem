@@ -63,7 +63,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/smart-trading-alarm.git
+git clone https://github.com/huliwei666/smart-trading-alarm.git
 cd smart-trading-alarm
 
 # 安装依赖
